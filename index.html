@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>In Every Universe, It's You ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+<div class="petals"></div>
+<div class="stars"></div>
+<body>
+
+<!-- LOADING SCREEN -->
+
+<div id="loadingScreen">
+
+<h2>✨ Creating Your Universe...</h2>
+
+<p id="loadingText"></p>
+
+</div>
+
+
+
+<!-- STARS -->
+
+<div id="stars"></div>
+
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h3>For The Most Beautiful Soul ❤️</h3>
+
+<h1>Angel 🌸</h1>
+
+<h2>In Every Universe,<br>It's You.</h2>
+
+<p>
+
+Out of billions of stars...
+
+Out of endless galaxies...
+
+If I had to live my life again,
+
+I'd still search for you.
+
+</p>
+
+<button id="journeyBtn">
+
+Begin Our Story 🌌
+
+</button>
+
+</div>
+
+</section>
+<!-- OUR STORY -->
+
+<section class="story">
+
+    <h1>The Day My Universe Changed ✨</h1>
+
+    <div class="story-card">
+
+        <h2>🌸 It All Started With An Argument...</h2>
+
+        <p>
+            Sometimes the most beautiful stories begin in the most unexpected ways.
+            Ours started with an argument.
+        </p>
+
+        <p>
+            You and one of my friends were arguing...
+            and I simply wanted to help sort everything out.
+        </p>
+
+        <p>
+            I never imagined that one small moment...
+            would introduce me to someone who would slowly become my favourite person.
+        </p>
+
+        <p>
+            Looking back now...
+            I don't remember the argument.
+            I only remember that it was the moment my universe quietly changed forever. ❤️
+        </p>
+
+    </div>
+
+</section>
+<!-- ANGEL'S GARDEN -->
+
+<section class="garden">
+
+    <h1>🌸 My Favourite Names For You 🌸</h1>
+
+    <p class="garden-sub">
+        Every nickname carries a different piece of my heart...
+    </p>
+
+    <div class="garden-grid">
+
+        <div class="flower-card">
+            <h2>🌸 Bacchuuuu</h2>
+            <p>The cutest soul in my universe.</p>
+        </div>
+
+        <div class="flower-card">
+            <h2>💖 Babbuuuu</h2>
+            <p>My safe place.</p>
+        </div>
+
+        <div class="flower-card">
+            <h2>🌷 Betuuuuu</h2>
+            <p>The one who makes everything brighter.</p>
+        </div>
+
+        <div class="flower-card">
+            <h2>💕 Jaanuuuu</h2>
+            <p>The reason I smile without realizing it.</p>
+        </div>
+
+        <div class="flower-card">
+            <h2>🌙 Radhaaaaa</h2>
+            <p>Forever special. Forever my favourite.</p>
+        </div>
+
+        <div class="flower-card">
+            <h2>😂 ANGEL JIIII</h2>
+            <p>Still my favourite way to make you adorably mad.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- PHOTO GALAXY -->
+
+<section class="gallery">
+
+    <h1>📸 Our Little Galaxy ✨</h1>
+
+    <p>Every picture is a memory I'll cherish forever. ❤️</p>
+
+    <div class="gallery-grid">
+
+        <img src="assets/photos/1.jpeg">
+        <img src="assets/photos/2.jpeg">
+        <img src="assets/photos/3.jpeg">
+        <img src="assets/photos/4.jpeg">
+        <img src="assets/photos/5.jpeg">
+        <img src="assets/photos/6.jpeg">
+        <img src="assets/photos/7.jpeg">
+        <img src="assets/photos/8.jpeg">
+        <img src="assets/photos/9.jpeg">
+        <img src="assets/photos/10.jpeg">
+        <img src="assets/photos/11.jpeg">
+        <img src="assets/photos/12.jpeg">
+
+    </div>
+
+</section>
+<!-- LOVE QUIZ -->
+
+<section class="quiz">
+
+<h1>💖 How Well Do You Know Us? 💖</h1>
+
+<p>Let's see if my Bacchuu remembers everything... 🥹</p>
+
+<div class="quiz-box">
+
+<h2 id="question">
+who loves the other more??!
+</h2>
+
+<div class="answers">
+
+<button onclick="checkAnswer(true)" id="a0"></button>
+ME
+<button onclick="checkAnswer(false)" id="a1"></button>
+YOU
+</div>
+
+<h2 id="quizResult"></h2>
+
+<button id="nextQuestion" onclick="nextQuestion()">
+
+Next ➜
+
+</button>
+
+</div>
+
+</section>
+<!-- LOVE QUIZ -->
+
+<section class="quiz">
+
+<h1>💖 How Well Do You Know Us? 💖</h1>
+
+<div class="quiz-box">
+
+<p id="question">
+Who solved our first argument?
+</p>
+
+<div id="answers">
+
+<button onclick="checkAnswer(true)">
+Drashya ❤️
+</button>
+
+<button onclick="checkAnswer(false)">
+Someone Else
+</button>
+
+</div>
+
+<p id="quizResult"></p>
+
+</div>
+
+</section>
+<!-- LOVE LETTER -->
+
+<section class="letter-section">
+
+    <h1>💌 A Letter From My Heart</h1>
+
+    <p class="letter-subtitle">
+        Some feelings are too big to fit into words...
+        but I still wanted to try.
+    </p>
+
+    <button id="openLetterBtn">❤️ Open My Heart ❤️</button>
+
+    <div class="letter-container" id="letterContainer">
+
+        <div class="letter-paper">
+
+            <h2>To My Bacchuuuu ❤️</h2>
+
+            <div class="letter-text">
+
+        Mahhhhhhhhhhhh cutuuuuuuuuuuuuuuu babbuuuuuuuuuuuuuuuuuuuu 🥹❤️ i loveeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee youuuuuuuuuuuhhhhhhhhhhhhhhhh ❤️♾️ soooooooooooooooooooooooooo muchhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh 🥺💖 yaaaaaaaawrrrrrrrrrr 😭💕 likeeeee aaappppp kitneeeeeeee cuteeeeee hooo yaaawrrrrrr 🥹🫶 likeeeee koiiiii itnaaaaa cuteeeeeee hotttttt 🔥 sexyyyyyyy 😩❤️ aurrrrrr pyaaarrraaaaa 🥰 attt theeeee sameeee timeeeeeee keseeeeee dikhhhhhh saktaaaaaa haiiiiiiii 😭💘 anddddd uskeeeee sathhhh sathhhhh itnaaaa acchaaaaa behaviourrrrr 🌸💖 likeeeeeee keseeeeeee yaawwrrrrr bacccchuuuuuuu 🥺❤️
+
+Anddddd sachhhhh boluuuuu naaaa 🤍 tohhhh i haddd neverrr thoughttt kiii merii koiii gffff banegiii 🥹💗 butttt bhagwannnn jiiiiii 🙏❤️ mereeee sathhhhh theeeee tohh unhoneeee unkiiii bestestttttt creationnnn 🌍✨ merkoooo dee diiii 🥹💞 andddd sachiiiii merkoooo believeeee nahiiii hoooo rahaaa 😭❤️ kiii meriiiii crushhhh 😭💕 meriiii gffff haiiii 🥹💖 likeeee meraaa naseebbb 🍀 ekkk dammm bestestttttt haiii yaawwrrrr 💝✨
+
+Anddd ikkkk aapkeee sathhh kitnaaa kuchhh hooo rahaaa haiii 😞❤️ andd tohhhh bhiiii aappppneee kabhiii giveee uppp nahiii kiyaaa 💪🥹 aurr karnaaaa bhiii matt pleaseeee 🤍🙏 legittt yehhh chizzz likhtee likhtee bhiii rooo rahaaa huuu meee 😭💔 anddddd pleaseeeee aapkooo mereeee samneee tihh itnaaaaa strongggg rehneee kii needd nahiiiii haiiii betuuuuuuuuuuu 🥺❤️ hummm sathhhh meee sabbbb handleeee karr lengeee 🤝💖 baccchuuuu tohhh negativeee thoughtsss ❌😔 mattt laanaaa aurrrr bee happpyyy 😊🌸 yaawrrr aaappp happpyyy happyyy rehtee hoo naa 🥹💛 tohh esaaa lagtaaa haiii sabbbb chizee perfectt challl rahii haiii ✨❤️ aurr sabbbb loveyyyy doveyyyy 💞 hooo jataaa haiii 🥹🌷
+
+Iss topiccc keee relatedd aurr baat nahiii karniii 😅❤️ causee ikk aapkaa moodd ruinn hoo jayegaaa 🥺 sooo justtt itnaaaa yaaddd rakhoo 🤍 kiii meree samnee stronggg matt rehnaaa 🫂❤️ anddd tensionnn matt lenaaa 😌🤍 hummm sathh mee sabbb handleee karr lengeeeee 🤝💖 okiiii!!!!???? 🥺❤️
+
+Aurrr baccchuuuu 🥹💖 legittt aapneee kitnaaaa accheseee rakhaa haiii yaawrr mujeeee 🫂❤️ likeeee aapp hiii mujeeee samajjj teeee hooo 🥹🤍 aurrr thatttt letterss wereee tooo gooddd yaawrrr 💌❤️ likeee mainneeee itnaaaaa hurtt kiyaa haiii 😭💔 tohh bhii kitnaaa pyaaarr kartee hooo aappp 🥹💖 anddd pakkkaaaa babbuuuuu 🤞❤️ abhseee esaa kuchhh nahiiiii hiii hogaa trusttt meeee 🫶💗 andddd wee aree legittt thee besttesttt 🥹👑 causee hummm sabb conflictss kalesshhhh kitnee accheseee handleee kartee haiii yaaaawrr 🤝💞
+
+Merkooo aurrr likhnaa haii 😭❤️ buttt firr shayaddd websitee crashh hoo jayegii 😂💻 sooo sabb compresss karnaa padd rahaa haiii 🥹 sorrrrrrrrrrrrryyyyyyyyyyyyyyyyy 🥺❤️
+
+Andddd attt theeee endddd 🌌❤️ itnaaaa kahudaaaaa kiiiii mahhhhh cutuuuuu radhaaaaaaa jiiiii 🌸💖 bakudiiiii 🥹❤️ dikuuuuu 🤍 i loveeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee youhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh ❤️♾️ alottttttttttttttttttttttttttttttttttttttttttttttt 🥺💖 andddddddddd aaaaaapppppp justtttt mereeeeee hoooo 🥹❤️ sirfffff mereeeeeeeeee 🫶🤍 mahhhh cutuuuuuu bacccchuuuuuuuuuuu 💕🌸
+
+Anddddd yaaawrr mujeeeee aapseee baaattt karnaaaaa 🥹❤️ kitnaaaa paasanddd haiii kyaaaa hiii btauuuu yaawrrrr 😭💖 likeee humm baat karteee haiii tohh timeeee ⏳✨ kahaa nikalll jataa haiii ptaa hii nahiii chaltaaaaaa 🥺❤️ sooo letss conclude itt withh a promiseeeee 🤞💍 kiii hummm sathh rahengeee humeshaaaa ❤️♾️ noo matterrr whattttt 🌎🤍 anddd humm ekk dusreee hooo sabbb shareee karengeeee 🫂💕 aurrr sathh meeee rahengeeeeee 🥹💖 pleaseeeeeeeeeee matttt chordnaaa mujeeeeeeeeeeeeeeeeee 🥺❤️ happpppyyyyyyyyyyyy girlfriendddddddd dayyyyyyyyy babbbuuuuuuuuuuu✨💗🧿💌😘😘😘
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- PROMISE -->
+
+<section class="promise">
+
+<h1>🤍 One Promise...</h1>
+
+<div class="promise-card">
+
+<p>
+
+I don't know what tomorrow will look like.
+
+I don't know how many fights we'll have.
+
+I don't know how many times we'll misunderstand each other.
+
+But I do know one thing...
+
+No matter what happens...
+
+No matter how difficult life gets...
+
+No matter how many people come and go...
+
+I'll always choose you.
+
+Again.
+
+Again.
+
+And again.
+
+Because if I had one life...
+
+or a thousand...
+
+I'd still search for you every single time.
+
+You are my favourite chapter,
+
+my safest place,
+
+my happiest coincidence,
+
+and my forever person.
+
+Happy Girlfriend's Day,
+
+My Bacchuuuu. ❤️
+
+— Yours Always,
+
+Drashya
+
+</p>
+
+</div>
+
+</section>
+<section class="ending">
+
+<h1>✨ Out Of Billions Of Stars...</h1>
+
+<h2>I'd Still Find You.</h2>
+
+<p>Happy Girlfriend's Day, Bacchuuuu ❤️</p>
+
+<p style="margin-top:30px;font-size:18px;">
+Made with every heartbeat by Drashya.
+</p>
+
+</section>
+<script src="script.js"></script>
+
+</body>
+
+</html>
